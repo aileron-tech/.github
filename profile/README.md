@@ -16,6 +16,4 @@ Aileron Technologies SAS (Aix-en-Provence, France) builds 100% on-premise verifi
 - **Unseen regressions & patch safety:** 28/28 caught at 52.8 ms P50; 0/417 false blocks across 435 LLM patches (~8 ms/patch).
 - **[Wingbox code-graph benchmarks](https://wingbox.dev/benchmarks):** reproducible pinned-commit runs across TypeScript, Python, Go, and Rust.
 
-[aileron-tech.com](https://aileron-tech.com)
-[wingbox.dev](https://wingbox.dev)
-contact@aileron-tech.fr
+[aileron-tech.com](https://aileron-tech.com) * [wingbox.dev](https://wingbox.dev) * contact@aileron-tech.fr
